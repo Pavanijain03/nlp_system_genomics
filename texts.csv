@@ -1,0 +1,52 @@
+text_id,text,source
+T001,"The rs429358 variant in the APOE gene is strongly associated with increased risk of Alzheimer's disease in multiple populations.",PMID12345678
+T002,"Genome-wide association study identified rs7412 linked to lipid metabolism and cardiovascular disease risk.",PMID23456789
+T003,"GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression.",PMID34567890
+T004,"Functional studies demonstrate that rs1801133 in MTHFR reduces enzyme activity and increases homocysteine levels.",PMID45678901
+T005,"The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility.",PMID56789012
+T006,"Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels.",PMID67890123
+T007,"Rare variants in APP, PSEN1, and PSEN2 cause early-onset familial Alzheimer's disease through amyloid-beta accumulation.",PMID78901234
+T008,"The C9orf72 repeat expansion is the most common genetic cause of frontotemporal dementia and amyotrophic lateral sclerosis.",PMID89012345
+T009,"Polygenic risk scores combining multiple SNPs improve prediction of late-onset Alzheimer's disease beyond APOE alone.",PMID90123456
+T010,"Single-cell RNA sequencing reveals that rs3742207 affects microglial gene expression in Alzheimer's disease brains.",PMID01234567
+T011,"CRISPR-Cas9 editing of rs63750847 in iPSC-derived neurons demonstrates functional impact on tau phosphorylation.",PMID11234568
+T012,"Meta-analysis of 50,000 individuals confirms rs11136000 in CLU is associated with Alzheimer's disease risk.",PMID22345679
+T013,"The rs3818361 variant near CR1 influences complement pathway activation and neuroinflammation in AD pathogenesis.",PMID33456780
+T014,"Mendelian randomization analysis suggests causal relationship between rs174547 in FADS1 and inflammatory markers.",PMID44567891
+T015,"Epigenome-wide association study found differential methylation at cg05575921 associated with APOE genotype.",PMID55678902
+T016,"Transcriptomic analysis reveals rs10948363 at CD2AP locus affects endocytic pathways in Alzheimer's disease.",PMID66789013
+T017,"The rs75932628 variant in TREM2 impairs microglial function and increases Alzheimer's disease susceptibility.",PMID77890124
+T018,"Network analysis identifies BIN1 as a hub gene, with rs744373 influencing tau pathology and synaptic dysfunction.",PMID88901235
+T019,"Proteomics study demonstrates that rs1476679 near ZCWPW1 affects protein levels in cerebrospinal fluid.",PMID99012346
+T020,"Machine learning models incorporating genetic variants, biomarkers, and imaging data improve early Alzheimer's diagnosis.",PMID00123457
+T021,"The rs2075650 polymorphism in TOMM40 shows linkage disequilibrium with APOE and affects mitochondrial function.",PMID10234568
+T022,"Chromatin immunoprecipitation sequencing reveals rs9331896 in CLU affects transcription factor binding sites.",PMID20345679
+T023,"Longitudinal cohort study spanning 15 years demonstrates rs9349407 at CD33 accelerates cognitive decline.",PMID30456780
+T024,"Multi-omics integration shows rs983392 near MS4A6A cluster affects immune cell composition in brain tissue.",PMID40567891
+T025,"Conditional analysis controlling for APOE identified independent signals at rs10838725 near CELF1 locus.",PMID50678902
+T026,"Fine-mapping of chromosome 19q13.3 region narrowed association signal to rs157580 affecting APOC1 expression.",PMID60789013
+T027,"Pathway enrichment analysis of GWAS hits reveals convergence on endocytosis, immune response, and lipid metabolism.",PMID70890124
+T028,"The rs138190086 rare variant in PLD3 shows incomplete penetrance and variable age of onset in families.",PMID80901235
+T029,"Structural MRI analysis demonstrates rs1799724 in TNF-alpha correlates with hippocampal atrophy rates.",PMID90012346
+T030,"Pharmacogenomics study found rs769449 affects response to acetylcholinesterase inhibitors in AD patients.",PMID01023457
+T031,"APOE4 carriers with rs405509 promoter variant show altered gene expression and accelerated amyloid deposition.",PMID11223568
+T032,"Systems biology approach integrating protein-protein interaction networks identifies novel disease modules.",PMID22334679
+T033,"The rs1990622 SNP upstream of ABCA7 is associated with altered cholesterol efflux and increased AD risk.",PMID33445780
+T034,"Whole exome sequencing in multiplex families identified rare damaging variants in SORL1 segregating with disease.",PMID44556891
+T035,"Immune cell profiling reveals rs9271192 in HLA-DRB1 affects T-cell responses and neuroinflammation.",PMID55667902
+T036,"Functional genomics using reporter assays confirmed rs11771145 at EPHA1 alters enhancer activity.",PMID66778013
+T037,"The rs35349669 insertion-deletion polymorphism in INPP5D affects splicing and microglial phagocytosis.",PMID77889124
+T038,"Ancestral analysis shows rs6857 protective effect in African populations but risk in European cohorts.",PMID88990235
+T039,"Three-dimensional genome organization analysis reveals rs6656401 disrupts chromatin looping near CR1.",PMID99001346
+T040,"Methylation quantitative trait loci analysis identifies rs7274581 as trans-regulator of multiple CpG sites.",PMID00112457
+T041,"Drug target prioritization using genetic evidence suggests PTK2B variants like rs28834970 for therapeutic intervention.",PMID10123568
+T042,"Transcription factor motif analysis shows rs1476679 affects binding of CTCF and alters gene regulation.",PMID20234679
+T043,"The rs4147929 variant in ABCA1 influences HDL levels and shows pleiotropy with cardiovascular traits.",PMID30345780
+T044,"Single nucleotide polymorphism array analysis identified copy number variation at 17q21.31 associated with tau haplotype.",PMID40456891
+T045,"Gene-environment interaction study found rs405509 effect modified by education and cognitive reserve.",PMID50567902
+T046,"Molecular dynamics simulation of rs63750066 in APP shows altered beta-secretase cleavage site structure.",PMID60678013
+T047,"The rs17125944 variant in FERMT2 was discovered through exome chip analysis of extreme phenotypes.",PMID70789124
+T048,"Cell-type specific eQTL analysis demonstrates rs1358030 affects PICALM expression only in neurons.",PMID80890235
+T049,"Age-stratified analysis reveals rs74615166 in KAT8 shows stronger association in early-onset cases.",PMID90901346
+T050,"Comparative genomics across species shows evolutionary conservation of rs9381040 regulatory region near CLU.",PMID01012457
+
