@@ -1,0 +1,77 @@
+text_id,subject,subject_type,relation,relation_type,object,object_type,evidence_span
+T001,rs429358,variant,associated with,association,APOE,gene,The rs429358 variant in the APOE gene is strongly associated with increased risk of Alzheimer's disease in multiple populations
+T001,rs429358,variant,associated with,association,Alzheimer's disease,disease,The rs429358 variant in the APOE gene is strongly associated with increased risk of Alzheimer's disease in multiple populations
+T001,APOE,gene,associated with,association,Alzheimer's disease,disease,The rs429358 variant in the APOE gene is strongly associated with increased risk of Alzheimer's disease in multiple populations
+T002,rs7412,variant,linked to,association,cardiovascular disease,disease,Genome-wide association study identified rs7412 linked to lipid metabolism and cardiovascular disease risk
+T002,rs7412,variant,linked to,association,linked to lipid metabolism and cardiovascular disease,disease,Genome-wide association study identified rs7412 linked to lipid metabolism and cardiovascular disease risk
+T003,rs6265,variant,associated with,association,BDNF,gene,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,associated with,association,polymorphism in BDNF affects cognitive function and is associated with depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,associated with,association,polymorphism in BDNF affects cognitive,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,associated with,association,cognitive function,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,associated with,association,depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,associated with,association,polymorphism in BDNF affects cognitive function and is associated with depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,associated with,association,polymorphism in BDNF affects cognitive,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,associated with,association,cognitive function,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,associated with,association,depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,affects,regulation,BDNF,gene,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,affects,regulation,polymorphism in BDNF affects cognitive function and is associated with depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,affects,regulation,polymorphism in BDNF affects cognitive,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,affects,regulation,cognitive function,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,rs6265,variant,affects,regulation,depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,affects,regulation,polymorphism in BDNF affects cognitive function and is associated with depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,affects,regulation,polymorphism in BDNF affects cognitive,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,affects,regulation,cognitive function,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T003,BDNF,gene,affects,regulation,depression,disease,GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression
+T005,rs4680,variant,susceptibility,risk,COMT,gene,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,susceptibility,risk,SNP,gene,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,susceptibility,risk,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,susceptibility,risk,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,COMT,gene,susceptibility,risk,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,COMT,gene,susceptibility,risk,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,SNP,gene,susceptibility,risk,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,SNP,gene,susceptibility,risk,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,modulates,regulation,COMT,gene,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,modulates,regulation,SNP,gene,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,modulates,regulation,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,modulates,regulation,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,COMT,gene,modulates,regulation,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,COMT,gene,modulates,regulation,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,SNP,gene,modulates,regulation,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,SNP,gene,modulates,regulation,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,influences,regulation,COMT,gene,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,influences,regulation,SNP,gene,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,influences,regulation,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,rs4680,variant,influences,regulation,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,COMT,gene,influences,regulation,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,COMT,gene,influences,regulation,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,SNP,gene,influences,regulation,schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T005,SNP,gene,influences,regulation,SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia,disease,The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility
+T006,rs12740374,variant,regulates,regulation,CELSR2,gene,Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels
+T006,rs12740374,variant,regulates,regulation,LDL,gene,Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels
+T006,rs12740374,variant,affects,regulation,CELSR2,gene,Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels
+T006,rs12740374,variant,affects,regulation,LDL,gene,Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels
+T010,rs3742207,variant,affects,regulation,RNA,gene,Single-cell RNA sequencing reveals that rs3742207 affects microglial gene expression in Alzheimer's disease brains
+T010,rs3742207,variant,affects,regulation,Alzheimer's disease,disease,Single-cell RNA sequencing reveals that rs3742207 affects microglial gene expression in Alzheimer's disease brains
+T010,RNA,gene,affects,regulation,Alzheimer's disease,disease,Single-cell RNA sequencing reveals that rs3742207 affects microglial gene expression in Alzheimer's disease brains
+T012,rs11136000,variant,associated with,association,CLU,gene,"Meta-analysis of 50,000 individuals confirms rs11136000 in CLU is associated with Alzheimer's disease risk"
+T012,rs11136000,variant,associated with,association,Alzheimer's disease,disease,"Meta-analysis of 50,000 individuals confirms rs11136000 in CLU is associated with Alzheimer's disease risk"
+T012,CLU,gene,associated with,association,Alzheimer's disease,disease,"Meta-analysis of 50,000 individuals confirms rs11136000 in CLU is associated with Alzheimer's disease risk"
+T013,rs3818361,variant,influences,regulation,CR1,gene,The rs3818361 variant near CR1 influences complement pathway activation and neuroinflammation in AD pathogenesis
+T015,cg05575921,variant,associated with,association,APOE,gene,Epigenome-wide association study found differential methylation at cg05575921 associated with APOE genotype
+T016,rs10948363,variant,affects,regulation,CD2AP,gene,Transcriptomic analysis reveals rs10948363 at CD2AP locus affects endocytic pathways in Alzheimer's disease
+T016,rs10948363,variant,affects,regulation,Alzheimer's disease,disease,Transcriptomic analysis reveals rs10948363 at CD2AP locus affects endocytic pathways in Alzheimer's disease
+T016,CD2AP,gene,affects,regulation,Alzheimer's disease,disease,Transcriptomic analysis reveals rs10948363 at CD2AP locus affects endocytic pathways in Alzheimer's disease
+T017,rs75932628,variant,susceptibility,risk,TREM2,gene,The rs75932628 variant in TREM2 impairs microglial function and increases Alzheimer's disease susceptibility
+T017,rs75932628,variant,susceptibility,risk,Alzheimer's disease,disease,The rs75932628 variant in TREM2 impairs microglial function and increases Alzheimer's disease susceptibility
+T017,TREM2,gene,susceptibility,risk,Alzheimer's disease,disease,The rs75932628 variant in TREM2 impairs microglial function and increases Alzheimer's disease susceptibility
+T019,rs1476679,variant,affects,regulation,ZCWPW1,gene,Proteomics study demonstrates that rs1476679 near ZCWPW1 affects protein levels in cerebrospinal fluid
+T021,rs2075650,variant,affects,regulation,TOMM40,gene,The rs2075650 polymorphism in TOMM40 shows linkage disequilibrium with APOE and affects mitochondrial function
+T021,rs2075650,variant,affects,regulation,APOE,gene,The rs2075650 polymorphism in TOMM40 shows linkage disequilibrium with APOE and affects mitochondrial function
+T022,rs9331896,variant,affects,regulation,CLU,gene,Chromatin immunoprecipitation sequencing reveals rs9331896 in CLU affects transcription factor binding sites
+T024,rs983392,variant,affects,regulation,MS4A6A,gene,Multi-omics integration shows rs983392 near MS4A6A cluster affects immune cell composition in brain tissue
+T033,rs1990622,variant,associated with,association,ABCA7,gene,The rs1990622 SNP upstream of ABCA7 is associated with altered cholesterol efflux and increased AD risk
+T035,rs9271192,variant,affects,regulation,HLA,gene,Immune cell profiling reveals rs9271192 in HLA-DRB1 affects T-cell responses and neuroinflammation
+T037,rs35349669,variant,affects,regulation,INPP5D,gene,The rs35349669 insertion-deletion polymorphism in INPP5D affects splicing and microglial phagocytosis
+T042,rs1476679,variant,affects,regulation,CTCF,gene,Transcription factor motif analysis shows rs1476679 affects binding of CTCF and alters gene regulation
+T043,rs4147929,variant,influences,regulation,ABCA1,gene,The rs4147929 variant in ABCA1 influences HDL levels and shows pleiotropy with cardiovascular traits
+T048,rs1358030,variant,affects,regulation,PICALM,gene,Cell-type specific eQTL analysis demonstrates rs1358030 affects PICALM expression only in neurons

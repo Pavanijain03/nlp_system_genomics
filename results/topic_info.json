@@ -1,0 +1,434 @@
+{
+  "n_topics": 5,
+  "kmeans_clusters": [
+    {
+      "cluster_id": 0,
+      "keywords": [
+        "study",
+        "demonstrates",
+        "cognitive",
+        "affects",
+        "analysis demonstrates",
+        "wide",
+        "wide association",
+        "association study",
+        "associated",
+        "response"
+      ],
+      "size": 9,
+      "scores": [
+        2.219395320315393,
+        1.9587799032791586,
+        1.4033163209282828,
+        0.8547406922166134,
+        0.7152578839807537,
+        0.6750493526897958,
+        0.6750493526897958,
+        0.6750493526897958,
+        0.6030928306866675,
+        0.5954837526617425
+      ],
+      "topic_name": "Analytical Methods"
+    },
+    {
+      "cluster_id": 1,
+      "keywords": [
+        "genetic",
+        "variants",
+        "onset",
+        "early",
+        "rare",
+        "cause",
+        "improve",
+        "shows",
+        "altered",
+        "alzheimer"
+      ],
+      "size": 10,
+      "scores": [
+        1.6302034451590033,
+        1.5340433007913714,
+        1.3961435336272756,
+        1.1240637830177205,
+        1.117273004794696,
+        1.0549806188302937,
+        0.9327691592135169,
+        0.9321324030748289,
+        0.8994277692452011,
+        0.8943367742906827
+      ],
+      "topic_name": "Disease Risk & Pathology"
+    },
+    {
+      "cluster_id": 2,
+      "keywords": [
+        "cell",
+        "influences",
+        "immune",
+        "region",
+        "near",
+        "shows",
+        "activity",
+        "genomics",
+        "snp",
+        "levels"
+      ],
+      "size": 12,
+      "scores": [
+        1.4973802571822203,
+        1.3414569765064726,
+        1.1509159487025453,
+        1.1489377014578304,
+        1.0807111598173345,
+        1.0134696849443947,
+        0.9803695436215452,
+        0.9602335143576133,
+        0.9524269318657145,
+        0.9133531015138238
+      ],
+      "topic_name": "GWAS & Association Studies"
+    },
+    {
+      "cluster_id": 3,
+      "keywords": [
+        "analysis",
+        "affects",
+        "polymorphism",
+        "alzheimer disease",
+        "alzheimer",
+        "microglial",
+        "disease",
+        "apoe",
+        "variant",
+        "reveals"
+      ],
+      "size": 15,
+      "scores": [
+        2.5224546916832575,
+        1.6448006628602143,
+        1.533359234447732,
+        1.464263778026938,
+        1.4038001702964154,
+        1.3518135661071484,
+        1.300786403111539,
+        1.219622418811766,
+        1.1334292784603677,
+        1.1318960446576558
+      ],
+      "topic_name": "GWAS & Association Studies"
+    },
+    {
+      "cluster_id": 4,
+      "keywords": [
+        "identifies",
+        "analysis identifies",
+        "protein",
+        "analysis",
+        "trait",
+        "loci analysis",
+        "quantitative",
+        "quantitative trait",
+        "trait loci",
+        "loci"
+      ],
+      "size": 4,
+      "scores": [
+        1.1387004317128735,
+        0.832447400546528,
+        0.7972928685980653,
+        0.5947635122376602,
+        0.585916939749286,
+        0.585916939749286,
+        0.585916939749286,
+        0.585916939749286,
+        0.585916939749286,
+        0.585916939749286
+      ],
+      "topic_name": "Functional Studies"
+    }
+  ],
+  "nmf_topics": [
+    {
+      "topic_id": 0,
+      "top_words": [
+        "affects",
+        "cell",
+        "reveals",
+        "immune",
+        "polymorphism",
+        "microglial",
+        "near",
+        "shows",
+        "expression",
+        "sequencing"
+      ],
+      "weights": [
+        1.0954615669569883,
+        0.8872267215542663,
+        0.624369306577013,
+        0.5394028292818273,
+        0.4284606964918808,
+        0.4027557408837649,
+        0.39248003716185936,
+        0.32717760767909354,
+        0.2653048849019983,
+        0.2491659987136287
+      ],
+      "topic_name": "Gene Expression & Regulation"
+    },
+    {
+      "topic_id": 1,
+      "top_words": [
+        "risk",
+        "disease",
+        "associated",
+        "alzheimer",
+        "apoe",
+        "multiple",
+        "analysis",
+        "populations",
+        "meta",
+        "identified"
+      ],
+      "weights": [
+        0.5333797521338177,
+        0.4832328412090442,
+        0.47597165210485287,
+        0.4358340027206171,
+        0.4198796183283655,
+        0.294063640775129,
+        0.2801465435613113,
+        0.22706238391979078,
+        0.222377367903134,
+        0.21542150427426163
+      ],
+      "topic_name": "Disease Risk & Pathology"
+    },
+    {
+      "topic_id": 2,
+      "top_words": [
+        "demonstrates",
+        "analysis",
+        "study",
+        "neurons",
+        "cognitive",
+        "tau",
+        "functional",
+        "protein",
+        "identifies",
+        "levels"
+      ],
+      "weights": [
+        0.8689223939237458,
+        0.44689372195320404,
+        0.3603110767132467,
+        0.302134743044276,
+        0.3003763958657844,
+        0.28264857998696774,
+        0.22000411619374047,
+        0.17888483643380526,
+        0.13878815039659467,
+        0.12845695645773814
+      ],
+      "topic_name": "Functional Studies"
+    },
+    {
+      "topic_id": 3,
+      "top_words": [
+        "genetic",
+        "variants",
+        "cause",
+        "suggests",
+        "early",
+        "using",
+        "alzheimer",
+        "improve",
+        "rare",
+        "onset"
+      ],
+      "weights": [
+        0.6932375902532578,
+        0.5949838682725356,
+        0.39668217317327686,
+        0.38665389700512687,
+        0.3692010322697358,
+        0.27738525138107606,
+        0.2649016165587581,
+        0.25997352610452296,
+        0.19702462651212405,
+        0.17405744244822638
+      ],
+      "topic_name": "Disease Risk & Pathology"
+    },
+    {
+      "topic_id": 4,
+      "top_words": [
+        "variant",
+        "shows",
+        "influences",
+        "altered",
+        "levels",
+        "expression",
+        "age",
+        "gene",
+        "cardiovascular",
+        "onset"
+      ],
+      "weights": [
+        0.5463183595532952,
+        0.4804421518403705,
+        0.33426231467624684,
+        0.2391909682538593,
+        0.23795859211230286,
+        0.23488718080407456,
+        0.21001838353127064,
+        0.1994675670030645,
+        0.18375531017552477,
+        0.1762693537972539
+      ],
+      "topic_name": "GWAS & Association Studies"
+    }
+  ],
+  "lda_topics": [
+    {
+      "topic_id": 0,
+      "top_words": [
+        "shows",
+        "analysis",
+        "gene",
+        "affects",
+        "reveals",
+        "risk",
+        "cell",
+        "influences",
+        "snp",
+        "association"
+      ],
+      "weights": [
+        5.220909801416368,
+        4.207251824088853,
+        4.007412634212574,
+        3.2032677367423616,
+        2.2035737843840444,
+        2.201351433460997,
+        2.2005756469154214,
+        2.2004572727701452,
+        2.198615823688545,
+        1.2011563095782172
+      ],
+      "topic_name": "GWAS & Association Studies"
+    },
+    {
+      "topic_id": 1,
+      "top_words": [
+        "study",
+        "functional",
+        "affects",
+        "reveals",
+        "demonstrates",
+        "cognitive",
+        "response",
+        "activity",
+        "immune",
+        "using"
+      ],
+      "weights": [
+        3.2009470671219744,
+        3.1999759632961866,
+        3.1998041956936727,
+        2.2051621468024414,
+        2.201724667866346,
+        2.2013972559509463,
+        2.199979212622689,
+        2.199975726536682,
+        1.2017669511808164,
+        1.2016293345705626
+      ],
+      "topic_name": "Functional Studies"
+    },
+    {
+      "topic_id": 2,
+      "top_words": [
+        "analysis",
+        "expression",
+        "disease",
+        "variants",
+        "associated",
+        "rare",
+        "near",
+        "clu",
+        "quantitative",
+        "loci"
+      ],
+      "weights": [
+        6.210003271179185,
+        3.2061221133441165,
+        3.2009305083543755,
+        2.2020492197102066,
+        2.201811396555783,
+        2.200691322935597,
+        2.2005339654709988,
+        2.199984606339299,
+        2.1999829148078627,
+        2.1999829148078627
+      ],
+      "topic_name": "Gene Expression & Regulation"
+    },
+    {
+      "topic_id": 3,
+      "top_words": [
+        "variant",
+        "alzheimer",
+        "disease",
+        "gene",
+        "risk",
+        "onset",
+        "apoe",
+        "shows",
+        "multiple",
+        "altered"
+      ],
+      "weights": [
+        5.2178025466450375,
+        3.2099732237560517,
+        3.20744944042419,
+        2.3978378566153293,
+        2.205770679362398,
+        2.2031827759324125,
+        2.2024468202202203,
+        2.202141534946529,
+        2.2018276344284544,
+        2.20154240384076
+      ],
+      "topic_name": "GWAS & Association Studies"
+    },
+    {
+      "topic_id": 4,
+      "top_words": [
+        "analysis",
+        "affects",
+        "near",
+        "identified",
+        "protein",
+        "genetic",
+        "cell",
+        "study",
+        "demonstrates",
+        "apoe"
+      ],
+      "weights": [
+        6.189146272804767,
+        5.199451726893623,
+        3.202947966481387,
+        3.2015675871197504,
+        3.199966102583623,
+        3.19993856232376,
+        3.19938423198549,
+        3.1990133886402607,
+        3.198210539145104,
+        3.1975172743420606
+      ],
+      "topic_name": "Functional Studies"
+    }
+  ]
+}

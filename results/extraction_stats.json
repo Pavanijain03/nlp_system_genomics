@@ -1,0 +1,15 @@
+{
+  "total_texts": 50,
+  "texts_with_variants": 42,
+  "texts_with_genes": 39,
+  "texts_with_diseases": 16,
+  "texts_with_relations": 23,
+  "total_variants": 42,
+  "total_genes": 45,
+  "total_diseases": 25,
+  "total_relations": 27,
+  "total_triples": 76,
+  "unique_variants": 40,
+  "unique_genes": 37,
+  "unique_diseases": 19
+}

@@ -1,0 +1,1069 @@
+[
+  {
+    "text_id": "T001",
+    "text": "The rs429358 variant in the APOE gene is strongly associated with increased risk of Alzheimer's disease in multiple populations.",
+    "entities": {
+      "variants": [
+        "rs429358"
+      ],
+      "genes": [
+        "APOE"
+      ],
+      "diseases": [
+        "Alzheimer's disease"
+      ]
+    },
+    "relations": [
+      {
+        "type": "association",
+        "pattern": "associated with",
+        "evidence_span": "The rs429358 variant in the APOE gene is strongly associated with increased risk of Alzheimer's disease in multiple populations"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 1,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T002",
+    "text": "Genome-wide association study identified rs7412 linked to lipid metabolism and cardiovascular disease risk.",
+    "entities": {
+      "variants": [
+        "rs7412"
+      ],
+      "genes": [],
+      "diseases": [
+        "cardiovascular disease",
+        "linked to lipid metabolism and cardiovascular disease"
+      ]
+    },
+    "relations": [
+      {
+        "type": "association",
+        "pattern": "linked to",
+        "evidence_span": "Genome-wide association study identified rs7412 linked to lipid metabolism and cardiovascular disease risk"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 0,
+    "n_diseases": 2,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T003",
+    "text": "GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression.",
+    "entities": {
+      "variants": [
+        "rs6265"
+      ],
+      "genes": [
+        "BDNF"
+      ],
+      "diseases": [
+        "polymorphism in BDNF affects cognitive function and is associated with depression",
+        "polymorphism in BDNF affects cognitive",
+        "cognitive function",
+        "depression"
+      ]
+    },
+    "relations": [
+      {
+        "type": "association",
+        "pattern": "associated with",
+        "evidence_span": "GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression"
+      },
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "GWAS meta-analysis revealed that the rs6265 polymorphism in BDNF affects cognitive function and is associated with depression"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 4,
+    "n_relations": 2
+  },
+  {
+    "text_id": "T004",
+    "text": "Functional studies demonstrate that rs1801133 in MTHFR reduces enzyme activity and increases homocysteine levels.",
+    "entities": {
+      "variants": [
+        "rs1801133"
+      ],
+      "genes": [
+        "MTHFR"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T005",
+    "text": "The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility.",
+    "entities": {
+      "variants": [
+        "rs4680"
+      ],
+      "genes": [
+        "COMT",
+        "SNP"
+      ],
+      "diseases": [
+        "schizophrenia",
+        "SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia"
+      ]
+    },
+    "relations": [
+      {
+        "type": "risk",
+        "pattern": "susceptibility",
+        "evidence_span": "The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility"
+      },
+      {
+        "type": "regulation",
+        "pattern": "modulates",
+        "evidence_span": "The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility"
+      },
+      {
+        "type": "regulation",
+        "pattern": "influences",
+        "evidence_span": "The rs4680 SNP in the COMT gene modulates dopamine catabolism and influences schizophrenia susceptibility"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 2,
+    "n_diseases": 2,
+    "n_relations": 3
+  },
+  {
+    "text_id": "T006",
+    "text": "Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels.",
+    "entities": {
+      "variants": [
+        "rs12740374"
+      ],
+      "genes": [
+        "CELSR2",
+        "LDL"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "regulates",
+        "evidence_span": "Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels"
+      },
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Expression quantitative trait loci analysis shows rs12740374 regulates CELSR2 expression and affects LDL cholesterol levels"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 2,
+    "n_diseases": 0,
+    "n_relations": 2
+  },
+  {
+    "text_id": "T007",
+    "text": "Rare variants in APP, PSEN1, and PSEN2 cause early-onset familial Alzheimer's disease through amyloid-beta accumulation.",
+    "entities": {
+      "variants": [],
+      "genes": [
+        "PSEN1",
+        "PSEN2",
+        "APP"
+      ],
+      "diseases": [
+        "Alzheimer's disease"
+      ]
+    },
+    "relations": [],
+    "n_variants": 0,
+    "n_genes": 3,
+    "n_diseases": 1,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T008",
+    "text": "The C9orf72 repeat expansion is the most common genetic cause of frontotemporal dementia and amyotrophic lateral sclerosis.",
+    "entities": {
+      "variants": [],
+      "genes": [],
+      "diseases": [
+        "repeat expansion is the most common genetic cause of frontotemporal dementia",
+        "frontotemporal dementia",
+        "amyotrophic lateral sclerosis"
+      ]
+    },
+    "relations": [],
+    "n_variants": 0,
+    "n_genes": 0,
+    "n_diseases": 3,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T009",
+    "text": "Polygenic risk scores combining multiple SNPs improve prediction of late-onset Alzheimer's disease beyond APOE alone.",
+    "entities": {
+      "variants": [],
+      "genes": [
+        "APOE"
+      ],
+      "diseases": [
+        "Alzheimer's disease"
+      ]
+    },
+    "relations": [],
+    "n_variants": 0,
+    "n_genes": 1,
+    "n_diseases": 1,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T010",
+    "text": "Single-cell RNA sequencing reveals that rs3742207 affects microglial gene expression in Alzheimer's disease brains.",
+    "entities": {
+      "variants": [
+        "rs3742207"
+      ],
+      "genes": [
+        "RNA"
+      ],
+      "diseases": [
+        "Alzheimer's disease"
+      ]
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Single-cell RNA sequencing reveals that rs3742207 affects microglial gene expression in Alzheimer's disease brains"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 1,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T011",
+    "text": "CRISPR-Cas9 editing of rs63750847 in iPSC-derived neurons demonstrates functional impact on tau phosphorylation.",
+    "entities": {
+      "variants": [
+        "rs63750847"
+      ],
+      "genes": [],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 0,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T012",
+    "text": "Meta-analysis of 50,000 individuals confirms rs11136000 in CLU is associated with Alzheimer's disease risk.",
+    "entities": {
+      "variants": [
+        "rs11136000"
+      ],
+      "genes": [
+        "CLU"
+      ],
+      "diseases": [
+        "Alzheimer's disease"
+      ]
+    },
+    "relations": [
+      {
+        "type": "association",
+        "pattern": "associated with",
+        "evidence_span": "Meta-analysis of 50,000 individuals confirms rs11136000 in CLU is associated with Alzheimer's disease risk"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 1,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T013",
+    "text": "The rs3818361 variant near CR1 influences complement pathway activation and neuroinflammation in AD pathogenesis.",
+    "entities": {
+      "variants": [
+        "rs3818361"
+      ],
+      "genes": [
+        "CR1"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "influences",
+        "evidence_span": "The rs3818361 variant near CR1 influences complement pathway activation and neuroinflammation in AD pathogenesis"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T014",
+    "text": "Mendelian randomization analysis suggests causal relationship between rs174547 in FADS1 and inflammatory markers.",
+    "entities": {
+      "variants": [
+        "rs174547"
+      ],
+      "genes": [
+        "FADS1"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T015",
+    "text": "Epigenome-wide association study found differential methylation at cg05575921 associated with APOE genotype.",
+    "entities": {
+      "variants": [
+        "cg05575921"
+      ],
+      "genes": [
+        "APOE"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "association",
+        "pattern": "associated with",
+        "evidence_span": "Epigenome-wide association study found differential methylation at cg05575921 associated with APOE genotype"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T016",
+    "text": "Transcriptomic analysis reveals rs10948363 at CD2AP locus affects endocytic pathways in Alzheimer's disease.",
+    "entities": {
+      "variants": [
+        "rs10948363"
+      ],
+      "genes": [
+        "CD2AP"
+      ],
+      "diseases": [
+        "Alzheimer's disease"
+      ]
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Transcriptomic analysis reveals rs10948363 at CD2AP locus affects endocytic pathways in Alzheimer's disease"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 1,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T017",
+    "text": "The rs75932628 variant in TREM2 impairs microglial function and increases Alzheimer's disease susceptibility.",
+    "entities": {
+      "variants": [
+        "rs75932628"
+      ],
+      "genes": [
+        "TREM2"
+      ],
+      "diseases": [
+        "Alzheimer's disease"
+      ]
+    },
+    "relations": [
+      {
+        "type": "risk",
+        "pattern": "susceptibility",
+        "evidence_span": "The rs75932628 variant in TREM2 impairs microglial function and increases Alzheimer's disease susceptibility"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 1,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T018",
+    "text": "Network analysis identifies BIN1 as a hub gene, with rs744373 influencing tau pathology and synaptic dysfunction.",
+    "entities": {
+      "variants": [
+        "rs744373"
+      ],
+      "genes": [
+        "BIN1"
+      ],
+      "diseases": [
+        "influencing tau pathology",
+        "influencing tau pathology and synaptic dysfunction"
+      ]
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 2,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T019",
+    "text": "Proteomics study demonstrates that rs1476679 near ZCWPW1 affects protein levels in cerebrospinal fluid.",
+    "entities": {
+      "variants": [
+        "rs1476679"
+      ],
+      "genes": [
+        "ZCWPW1"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Proteomics study demonstrates that rs1476679 near ZCWPW1 affects protein levels in cerebrospinal fluid"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T020",
+    "text": "Machine learning models incorporating genetic variants, biomarkers, and imaging data improve early Alzheimer's diagnosis.",
+    "entities": {
+      "variants": [],
+      "genes": [],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 0,
+    "n_genes": 0,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T021",
+    "text": "The rs2075650 polymorphism in TOMM40 shows linkage disequilibrium with APOE and affects mitochondrial function.",
+    "entities": {
+      "variants": [
+        "rs2075650"
+      ],
+      "genes": [
+        "TOMM40",
+        "APOE"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "The rs2075650 polymorphism in TOMM40 shows linkage disequilibrium with APOE and affects mitochondrial function"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 2,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T022",
+    "text": "Chromatin immunoprecipitation sequencing reveals rs9331896 in CLU affects transcription factor binding sites.",
+    "entities": {
+      "variants": [
+        "rs9331896"
+      ],
+      "genes": [
+        "CLU"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Chromatin immunoprecipitation sequencing reveals rs9331896 in CLU affects transcription factor binding sites"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T023",
+    "text": "Longitudinal cohort study spanning 15 years demonstrates rs9349407 at CD33 accelerates cognitive decline.",
+    "entities": {
+      "variants": [
+        "rs9349407"
+      ],
+      "genes": [
+        "CD33"
+      ],
+      "diseases": [
+        "accelerates cognitive",
+        "cognitive decline"
+      ]
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 2,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T024",
+    "text": "Multi-omics integration shows rs983392 near MS4A6A cluster affects immune cell composition in brain tissue.",
+    "entities": {
+      "variants": [
+        "rs983392"
+      ],
+      "genes": [
+        "MS4A6A"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Multi-omics integration shows rs983392 near MS4A6A cluster affects immune cell composition in brain tissue"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T025",
+    "text": "Conditional analysis controlling for APOE identified independent signals at rs10838725 near CELF1 locus.",
+    "entities": {
+      "variants": [
+        "rs10838725"
+      ],
+      "genes": [
+        "CELF1",
+        "APOE"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 2,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T026",
+    "text": "Fine-mapping of chromosome 19q13.3 region narrowed association signal to rs157580 affecting APOC1 expression.",
+    "entities": {
+      "variants": [
+        "rs157580"
+      ],
+      "genes": [
+        "APOC1"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T027",
+    "text": "Pathway enrichment analysis of GWAS hits reveals convergence on endocytosis, immune response, and lipid metabolism.",
+    "entities": {
+      "variants": [],
+      "genes": [],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 0,
+    "n_genes": 0,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T028",
+    "text": "The rs138190086 rare variant in PLD3 shows incomplete penetrance and variable age of onset in families.",
+    "entities": {
+      "variants": [
+        "rs138190086"
+      ],
+      "genes": [
+        "PLD3"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T029",
+    "text": "Structural MRI analysis demonstrates rs1799724 in TNF-alpha correlates with hippocampal atrophy rates.",
+    "entities": {
+      "variants": [
+        "rs1799724"
+      ],
+      "genes": [
+        "TNF"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T030",
+    "text": "Pharmacogenomics study found rs769449 affects response to acetylcholinesterase inhibitors in AD patients.",
+    "entities": {
+      "variants": [
+        "rs769449"
+      ],
+      "genes": [],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Pharmacogenomics study found rs769449 affects response to acetylcholinesterase inhibitors in AD patients"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 0,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T031",
+    "text": "APOE4 carriers with rs405509 promoter variant show altered gene expression and accelerated amyloid deposition.",
+    "entities": {
+      "variants": [
+        "rs405509"
+      ],
+      "genes": [
+        "APOE4"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T032",
+    "text": "Systems biology approach integrating protein-protein interaction networks identifies novel disease modules.",
+    "entities": {
+      "variants": [],
+      "genes": [],
+      "diseases": [
+        "protein interaction networks identifies novel disease"
+      ]
+    },
+    "relations": [],
+    "n_variants": 0,
+    "n_genes": 0,
+    "n_diseases": 1,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T033",
+    "text": "The rs1990622 SNP upstream of ABCA7 is associated with altered cholesterol efflux and increased AD risk.",
+    "entities": {
+      "variants": [
+        "rs1990622"
+      ],
+      "genes": [
+        "ABCA7"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "association",
+        "pattern": "associated with",
+        "evidence_span": "The rs1990622 SNP upstream of ABCA7 is associated with altered cholesterol efflux and increased AD risk"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T034",
+    "text": "Whole exome sequencing in multiplex families identified rare damaging variants in SORL1 segregating with disease.",
+    "entities": {
+      "variants": [],
+      "genes": [
+        "SORL1"
+      ],
+      "diseases": [
+        "segregating with disease"
+      ]
+    },
+    "relations": [],
+    "n_variants": 0,
+    "n_genes": 1,
+    "n_diseases": 1,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T035",
+    "text": "Immune cell profiling reveals rs9271192 in HLA-DRB1 affects T-cell responses and neuroinflammation.",
+    "entities": {
+      "variants": [
+        "rs9271192"
+      ],
+      "genes": [
+        "HLA"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Immune cell profiling reveals rs9271192 in HLA-DRB1 affects T-cell responses and neuroinflammation"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T036",
+    "text": "Functional genomics using reporter assays confirmed rs11771145 at EPHA1 alters enhancer activity.",
+    "entities": {
+      "variants": [
+        "rs11771145"
+      ],
+      "genes": [
+        "EPHA1"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T037",
+    "text": "The rs35349669 insertion-deletion polymorphism in INPP5D affects splicing and microglial phagocytosis.",
+    "entities": {
+      "variants": [
+        "rs35349669"
+      ],
+      "genes": [
+        "INPP5D"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "The rs35349669 insertion-deletion polymorphism in INPP5D affects splicing and microglial phagocytosis"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T038",
+    "text": "Ancestral analysis shows rs6857 protective effect in African populations but risk in European cohorts.",
+    "entities": {
+      "variants": [
+        "rs6857"
+      ],
+      "genes": [],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 0,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T039",
+    "text": "Three-dimensional genome organization analysis reveals rs6656401 disrupts chromatin looping near CR1.",
+    "entities": {
+      "variants": [
+        "rs6656401"
+      ],
+      "genes": [
+        "CR1"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T040",
+    "text": "Methylation quantitative trait loci analysis identifies rs7274581 as trans-regulator of multiple CpG sites.",
+    "entities": {
+      "variants": [
+        "rs7274581"
+      ],
+      "genes": [],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 0,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T041",
+    "text": "Drug target prioritization using genetic evidence suggests PTK2B variants like rs28834970 for therapeutic intervention.",
+    "entities": {
+      "variants": [
+        "rs28834970"
+      ],
+      "genes": [
+        "PTK2B"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T042",
+    "text": "Transcription factor motif analysis shows rs1476679 affects binding of CTCF and alters gene regulation.",
+    "entities": {
+      "variants": [
+        "rs1476679"
+      ],
+      "genes": [
+        "CTCF"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Transcription factor motif analysis shows rs1476679 affects binding of CTCF and alters gene regulation"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T043",
+    "text": "The rs4147929 variant in ABCA1 influences HDL levels and shows pleiotropy with cardiovascular traits.",
+    "entities": {
+      "variants": [
+        "rs4147929"
+      ],
+      "genes": [
+        "ABCA1"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "influences",
+        "evidence_span": "The rs4147929 variant in ABCA1 influences HDL levels and shows pleiotropy with cardiovascular traits"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T044",
+    "text": "Single nucleotide polymorphism array analysis identified copy number variation at 17q21.31 associated with tau haplotype.",
+    "entities": {
+      "variants": [],
+      "genes": [],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "association",
+        "pattern": "associated with",
+        "evidence_span": "31 associated with tau haplotype"
+      }
+    ],
+    "n_variants": 0,
+    "n_genes": 0,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T045",
+    "text": "Gene-environment interaction study found rs405509 effect modified by education and cognitive reserve.",
+    "entities": {
+      "variants": [
+        "rs405509"
+      ],
+      "genes": [],
+      "diseases": [
+        "effect modified by education and cognitive"
+      ]
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 0,
+    "n_diseases": 1,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T046",
+    "text": "Molecular dynamics simulation of rs63750066 in APP shows altered beta-secretase cleavage site structure.",
+    "entities": {
+      "variants": [
+        "rs63750066"
+      ],
+      "genes": [
+        "APP"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T047",
+    "text": "The rs17125944 variant in FERMT2 was discovered through exome chip analysis of extreme phenotypes.",
+    "entities": {
+      "variants": [
+        "rs17125944"
+      ],
+      "genes": [
+        "FERMT2"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T048",
+    "text": "Cell-type specific eQTL analysis demonstrates rs1358030 affects PICALM expression only in neurons.",
+    "entities": {
+      "variants": [
+        "rs1358030"
+      ],
+      "genes": [
+        "PICALM"
+      ],
+      "diseases": []
+    },
+    "relations": [
+      {
+        "type": "regulation",
+        "pattern": "affects",
+        "evidence_span": "Cell-type specific eQTL analysis demonstrates rs1358030 affects PICALM expression only in neurons"
+      }
+    ],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 1
+  },
+  {
+    "text_id": "T049",
+    "text": "Age-stratified analysis reveals rs74615166 in KAT8 shows stronger association in early-onset cases.",
+    "entities": {
+      "variants": [
+        "rs74615166"
+      ],
+      "genes": [
+        "KAT8"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  },
+  {
+    "text_id": "T050",
+    "text": "Comparative genomics across species shows evolutionary conservation of rs9381040 regulatory region near CLU.",
+    "entities": {
+      "variants": [
+        "rs9381040"
+      ],
+      "genes": [
+        "CLU"
+      ],
+      "diseases": []
+    },
+    "relations": [],
+    "n_variants": 1,
+    "n_genes": 1,
+    "n_diseases": 0,
+    "n_relations": 0
+  }
+]
